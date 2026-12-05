@@ -1,1 +1,1 @@
-"""Authentication package for CodePilot AI backend."""
+"""Authentication  package for CodePilot AI backend."""
